@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dijontech.org/sitemap.xml
